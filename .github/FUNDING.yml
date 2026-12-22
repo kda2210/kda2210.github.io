@@ -1,0 +1,14 @@
+# Place this file at: .github/FUNDING.yml (on the default branch).
+#
+# `custom` accepts up to 4 URLs. These are the official support channels listed in README.md
+# (section "Voluntary Support"). Keep README.md, this file and the "Official channels" part of
+# TRADEMARKS.md in sync whenever a channel is added or removed.
+#
+# GitHub Sponsors is not used. If you set up a Sponsors profile later, uncomment the next line.
+# github: kda2210
+
+custom:
+  - "https://boosty.to/kda2210"
+  - "https://pay.cloudtips.ru/p/89752366"
+  - "https://yoomoney.ru/to/4100119409642062"
+  - "https://github.com/kda2210/kda2210.github.io#en-support"
