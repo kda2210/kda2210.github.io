@@ -3,7 +3,7 @@
 <a name="en-top"></a>
 # Contributing
 
-Thank you for wanting to help the project.
+Thank you for wanting to help the project. Please follow the [Code of Conduct](CODE_OF_CONDUCT.md).
 
 ## Before you open an issue
 
@@ -66,7 +66,7 @@ You give your agreement by ticking the box in the pull request template (or by w
 <a name="ru-top"></a>
 # Участие в разработке
 
-Спасибо за желание помочь проекту.
+Спасибо за желание помочь проекту. Пожалуйста, соблюдайте [Кодекс поведения](CODE_OF_CONDUCT.md).
 
 ## Перед созданием issue
 

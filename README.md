@@ -38,6 +38,7 @@
 - [License](#en-license)
 - [Support](#en-support)
 - [For Organizations & Partners](#en-partners)
+- [Contributing](#en-contributing)
 <!-- ROADMAP TOGGLE (toc): delete this comment pair to show the entry for a project that has a roadmap
 - [Public Roadmap](#en-roadmap)
 -->
@@ -215,6 +216,7 @@ LICENSE                — GNU GPL v3 or later (source code)
 TRADEMARKS.md          — project name, logo and icon policy
 SECURITY.md            — how to report a security issue
 CONTRIBUTING.md        — how to contribute and the contribution terms
+CODE_OF_CONDUCT.md     — code of conduct
 THIRD_PARTY.md         — origin of the icons and trademark notices
 .github/FUNDING.yml    — support links shown by GitHub
 .github/PULL_REQUEST_TEMPLATE.md — checklist and consent for pull requests
@@ -453,6 +455,7 @@ Want to suggest something? [Open an issue](https://github.com/kda2210/kda2210.gi
 Fixes and improvements are welcome.
 
 - Read [CONTRIBUTING.md](CONTRIBUTING.md): how to report a problem, how to run and check the page, and what makes a good pull request.
+- Please follow the [Code of Conduct](CODE_OF_CONDUCT.md).
 - Keep the project's principles: no external requests, no tracking, no frameworks or libraries.
 - By sending a pull request you agree to the [contribution terms](CONTRIBUTING.md#en-terms). In short: you keep your copyright, the project stays GPL-3.0-or-later for everyone, and I may use your contribution in this and my other projects on any terms, with no obligations to you beyond credit in the git history.
 
@@ -511,6 +514,7 @@ Whether or not you decide to support these projects, I'm sincerely grateful to e
 - [Лицензия](#ru-license)
 - [Поддержка](#ru-support)
 - [Организациям и партнёрам](#ru-partners)
+- [Участие в разработке](#ru-contributing)
 <!-- ROADMAP TOGGLE (toc): удалите эту пару комментариев, чтобы показать пункт для проекта с дорожной картой
 - [Планы развития](#ru-roadmap)
 -->
@@ -688,6 +692,7 @@ LICENSE                — GNU GPL версии 3 или более поздне
 TRADEMARKS.md          — правила использования названия, логотипа и значка проекта
 SECURITY.md            — инструкция по сообщению о проблемах безопасности
 CONTRIBUTING.md        — как принять участие и условия участия
+CODE_OF_CONDUCT.md     — кодекс поведения
 THIRD_PARTY.md         — происхождение иконок и уведомления о товарных знаках
 .github/FUNDING.yml    — ссылки на поддержку, которые показывает GitHub
 .github/PULL_REQUEST_TEMPLATE.md — чек-лист и согласие для pull request
@@ -926,6 +931,7 @@ GBVZ3TMMJLWJ7RUCM2X6QQZADWHFLHEGDDVOT3TPLVLJFQOCEGVLUCU4
 Исправления и улучшения приветствуются.
 
 - Прочитайте [CONTRIBUTING.md](CONTRIBUTING.md#ru-top): как сообщить о проблеме, как запустить и проверить страницу и каким должен быть хороший pull request.
+- Пожалуйста, соблюдайте [Кодекс поведения](CODE_OF_CONDUCT.md).
 - Сохраняйте принципы проекта: без внешних запросов, без отслеживания, без фреймворков и библиотек.
 - Отправляя pull request, вы соглашаетесь с [условиями участия](CONTRIBUTING.md#ru-terms). Коротко: авторские права на ваш вклад остаются у вас, для всех проект остаётся под GPL-3.0-or-later, а я могу использовать ваш вклад в этом и в других моих проектах на любых условиях, без обязательств перед вами, кроме указания авторства в истории Git.
 

@@ -11,7 +11,7 @@
 -->
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Важно, что внутри.</title>
-<meta name="description" content="Важно, что внутри.">
+<meta name="description" content="Цифровая визитка kda2210: Telegram, почта, ВКонтакте и телефон в одно касание. Без рекламы и отслеживания, с открытым исходным кодом.">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#120417">
 <link rel="canonical" href="https://kda2210.github.io/">
@@ -26,15 +26,15 @@
 <meta property="og:url" content="https://kda2210.github.io/">
 <meta property="og:image" content="https://avatars.githubusercontent.com/u/193797799?s=300">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Kda2210">
-<meta property="og:description" content="Важно, что внутри.">
+<meta property="og:title" content="kda2210">
+<meta property="og:description" content="Цифровая визитка kda2210: Telegram, почта, ВКонтакте и телефон в одно касание. Без рекламы и отслеживания, с открытым исходным кодом.">
 <meta name="twitter:card" content="summary">
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Person",
-  "name": "Kda2210",
+  "name": "kda2210",
   "url": "https://kda2210.github.io/",
   "sameAs": ["https://vk.com/kda2210", "https://t.me/kda2210"]
 }
@@ -289,6 +289,8 @@ body{
   opacity:0;
   transform: translateY(8px) scale(.9);
   touch-action: manipulation;
+  cursor:pointer;
+  -webkit-appearance:none; appearance:none;
 }
 .vcard-fab svg{ width:22px; height:22px; fill:currentColor; flex-shrink:0; }
 @media (hover:hover){ .vcard-fab:hover{ filter:brightness(1.15); } }
@@ -368,7 +370,7 @@ body{
   <div class="hero">
     <div class="avatar-wrap" id="avatar-wrap">
       <img class="avatar" src="https://avatars.githubusercontent.com/u/193797799?s=300"
-        alt="Аватар Kda2210" width="112" height="112" loading="eager" decoding="async"
+        alt="Аватар kda2210" width="112" height="112" loading="eager" decoding="async"
         onerror="this.onerror=null; this.parentNode.classList.add('avatar-failed');">
     </div>
     <h1 class="hero-title" id="hero-title">Важно, что внутри.</h1>
@@ -411,10 +413,10 @@ body{
   <span id="clock-text"></span>
 </div>
 
-<a href="#" id="vcard-fab" class="vcard-fab" data-i18n="vcard">
+<button type="button" id="vcard-fab" class="vcard-fab" data-i18n="vcard">
   <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M5.5 3h10.9L21 7.6v10.9a2.5 2.5 0 01-2.5 2.5h-13A2.5 2.5 0 013 18.5v-13A2.5 2.5 0 015.5 3zM6.6 4.9v3.9h8.8V4.9zM6.6 12.2v6.9h10.8v-6.9zM8.5 14.2v1.1h7v-1.1zM8.5 16.5v1.1h5v-1.1z"/></svg>
   <span class="btn-text sr-only">Сохранить контакт</span>
-</a>
+</button>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
@@ -424,11 +426,11 @@ body{
     ru: { title:'Важно, что внутри.', sub:'Выбирай удобный способ связи.', divider:'или',
           tg:"Написать в Telegram", email:"Написать на почту", vk:"Написать ВКонтакте", phone:"Позвонить",
           vcard:"Сохранить контакт", copied:"Скопировано", secret:"Поймал(а) радужный портал 🌈✨",
-          avatarAlt:"Аватар Kda2210" },
+          avatarAlt:"Аватар kda2210" },
     en: { title:'What matters is what\u2019s inside.', sub:'Choose a convenient way to get in touch.', divider:'or',
           tg:"Write in Telegram", email:"Write an email", vk:"Write in VK", phone:"Call",
           vcard:"Save contact", copied:"Copied", secret:"Caught the rainbow portal 🌈✨",
-          avatarAlt:"Kda2210 avatar" }
+          avatarAlt:"kda2210 avatar" }
   };
 
   const htmlRoot = document.getElementById('html-root');
@@ -550,10 +552,19 @@ body{
   const vcardBtn = document.getElementById('vcard-fab');
   if (vcardBtn) {
     const vcard =
-      "BEGIN:VCARD\r\nVERSION:3.0\r\nN:;Kda2210;;;\r\nFN:Kda2210\r\nTEL;TYPE=CELL:+79199330482\r\n" +
+      "BEGIN:VCARD\r\nVERSION:3.0\r\nN:;kda2210;;;\r\nFN:kda2210\r\nTEL;TYPE=CELL:+79199330482\r\n" +
       "EMAIL:kda2210@duck.com\r\nURL:tg://resolve?domain=kda2210\r\nURL:https://vk.com/kda2210\r\nEND:VCARD\r\n";
-    vcardBtn.href = "data:text/vcard;charset=utf-8," + encodeURIComponent(vcard);
-    vcardBtn.setAttribute('download', 'kda2210.vcf');
+    const vcardHref = "data:text/vcard;charset=utf-8," + encodeURIComponent(vcard);
+    vcardBtn.addEventListener('click', function() {
+      // У кнопки нет href и download, поэтому то же скачивание запускает временная ссылка.
+      const a = document.createElement('a');
+      a.href = vcardHref;
+      a.setAttribute('download', 'kda2210.vcf');
+      a.style.display = 'none';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+    });
   }
 
   const phoneBtn = document.getElementById('phone-btn');
