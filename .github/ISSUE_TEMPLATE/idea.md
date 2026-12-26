@@ -1,11 +1,11 @@
 ---
-name: Idea / Идея
-about: Suggest an improvement / Предложить улучшение
+name: Идея / Idea
+about: Предложить улучшение / Suggest an improvement
 labels: enhancement
 ---
 
-**What would you like to see? / Что вы хотели бы увидеть?**
+**Что вы хотели бы увидеть? / What would you like to see?**
 
-**Why would it help? / Чем это поможет?**
+**Чем это поможет? / Why would it help?**
 
-**Does it fit the project's principles (no external requests, no tracking, no libraries)? / Соответствует ли это принципам проекта (без внешних запросов, отслеживания и библиотек)?**
+**Соответствует ли это принципам проекта (без внешних запросов, отслеживания и библиотек)? / Does it fit the project's principles (no external requests, no tracking, no libraries)?**

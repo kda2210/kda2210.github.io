@@ -1,18 +1,18 @@
 ---
-name: Bug report / Сообщение об ошибке
-about: Something does not work as described / Что-то работает не так, как описано
+name: Сообщение об ошибке / Bug report
+about: Что-то работает не так, как описано / Something does not work as described
 labels: bug
 ---
 
-**What happened? / Что произошло?**
+**Что произошло? / What happened?**
 
-**Steps to reproduce / Шаги воспроизведения**
+**Шаги воспроизведения / Steps to reproduce**
 
 1.
 2.
 
-**Expected and actual behaviour / Ожидаемое и фактическое поведение**
+**Ожидаемое и фактическое поведение / Expected and actual behaviour**
 
-**Browser and version, device and OS / Браузер и версия, устройство и ОС**
+**Браузер и версия, устройство и ОС / Browser and version, device and OS**
 
-**Screenshot (optional) / Скриншот (по желанию)**
+**Скриншот (по желанию) / Screenshot (optional)**
