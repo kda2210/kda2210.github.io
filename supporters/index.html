@@ -7,8 +7,8 @@
   SPDX-License-Identifier: GPL-3.0-or-later
 -->
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hall of Supporters — kda2210</title>
-<meta name="description" content="A shared record of everyone who has chosen to support kda2210's open-source projects.">
+<title>Стена поддержавших — kda2210</title>
+<meta name="description" content="Общий список всех, кто по собственному желанию поддержал открытые проекты kda2210.">
 <meta name="theme-color" content="#efeee8">
 <link rel="canonical" href="https://kda2210.github.io/supporters/">
 
@@ -19,8 +19,8 @@
 <meta property="og:url" content="https://kda2210.github.io/supporters/">
 <meta property="og:image" content="https://avatars.githubusercontent.com/u/193797799?s=300">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Hall of Supporters — kda2210">
-<meta property="og:description" content="A shared record of everyone who has chosen to support kda2210's open-source projects.">
+<meta property="og:title" content="Стена поддержавших — kda2210">
+<meta property="og:description" content="Общий список всех, кто по собственному желанию поддержал открытые проекты kda2210.">
 <meta name="twitter:card" content="summary">
 
 <!-- Шрифты не загружаются из сети: используются шрифты, уже установленные на устройстве -->
@@ -164,15 +164,16 @@
     }
   }
 </style>
+<noscript><style>.langtoggle{display:none;}</style></noscript>
 </head>
 <body>
 
 <header class="topbar">
   <div class="wrap">
     <a class="brand" href="https://kda2210.github.io">kda2210</a>
-    <div class="langtoggle" role="group" aria-label="Language / Язык">
-      <button type="button" id="btn-en" aria-pressed="false">EN</button>
+    <div class="langtoggle" role="group" aria-label="Язык / Language">
       <button type="button" id="btn-ru" aria-pressed="true">RU</button>
+      <button type="button" id="btn-en" aria-pressed="false">EN</button>
     </div>
   </div>
 </header>
@@ -189,7 +190,7 @@
 
       <div class="i18n" lang="en">
         <h1>Hall of Supporters</h1>
-        <p>A shared record of everyone — people and organizations — who has chosen, on their own, to support one or more of my projects. Being listed here is not a privilege or a status inside any app, just a public thank-you, and only ever with that person's consent. The full philosophy behind this is written up in the <a href="https://github.com/kda2210/kda2210.github.io">card's README</a>.</p>
+        <p>A shared record of everyone — people and organizations — who has chosen, on their own, to support one or more of my projects. Being listed here is not a privilege or a status inside any app, just a public thank-you, and only ever with that person's consent. The full philosophy behind this is written up in the <a href="https://github.com/kda2210/kda2210.github.io#en-top">card's README</a>.</p>
       </div>
       <div class="i18n" lang="ru">
         <h1>Стена поддержавших</h1>
@@ -308,7 +309,7 @@
     function mailto(subject, body){
       return 'mailto:' + EMAIL
         + '?subject=' + encodeURIComponent(subject)
-        + '&body=' + encodeURIComponent(body);
+        + '&body=' + encodeURIComponent(body.replace(/\n/g, '\r\n'));   // в mailto перенос строки — это CRLF
     }
 
     document.getElementById('mail-partner-en').href = mailto(

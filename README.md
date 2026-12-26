@@ -1,486 +1,10 @@
-<p align="right"><a href="#en-top"><b>🇬🇧 English</b></a> · <a href="#ru-top">🇷🇺 Русский</a></p>
+<p align="right"><a href="#ru-top"><b>🇷🇺 Русский</b></a> · <a href="#en-top">🇬🇧 English</a></p>
 
 # 🪪 kda2210.github.io
 
 ---
 
-<a name="en-top"></a>
-# 🇬🇧 English
-
-*A personal digital business card in one HTML file, with more attention to detail than you might expect.*
-
-<p align="center">
-<a href="#en-about">📖 About</a> ·
-<a href="#en-try">🔗 Try it</a> ·
-<a href="#en-features">✨ Features</a> ·
-<a href="#en-license">📄 License</a> ·
-<a href="#en-support"><img src="https://img.shields.io/badge/%E2%9D%A4%EF%B8%8F-Support%20this%20project-e25555" alt="Support this project"></a> ·
-<a href="#en-partners">🏛️ Partners</a> ·
-<!-- ROADMAP TOGGLE (nav): delete this comment pair to show the link for a project that has a roadmap
-<a href="#en-roadmap">🗺️ Roadmap</a> ·
--->
-<a href="#en-contributing">🤝 Contributing</a> ·
-<a href="https://github.com/kda2210/kda2210.github.io/issues">🐛 Issues</a> ·
-<a href="#ru-top">🇷🇺 RU</a>
-</p>
-
-<details>
-<summary>📑 Table of contents</summary>
-
-- [About](#en-about)
-- [Screenshots](#en-screenshots)
-- [Try it](#en-try)
-- [Features](#en-features)
-- [Built with](#en-built-with)
-- [Want to build your own?](#en-fork)
-- [Security](#en-security)
-- [FAQ](#en-faq)
-- [License](#en-license)
-- [Support](#en-support)
-- [For Organizations & Partners](#en-partners)
-- [Contributing](#en-contributing)
-<!-- ROADMAP TOGGLE (toc): delete this comment pair to show the entry for a project that has a roadmap
-- [Public Roadmap](#en-roadmap)
--->
-- 🐛 [Report an issue](https://github.com/kda2210/kda2210.github.io/issues) ↗
-
-</details>
-
-**A personal page doesn't need a framework, a build process, or a long list of dependencies.**
-
-I wanted to see how much I could build in a single HTML file without making the project harder to use or maintain.
-
-> **How much can one HTML file do?**
-
-See for yourself: **[kda2210.github.io](https://kda2210.github.io)**
-
----
-
-**Free. No ads. No subscriptions. Works offline. Open Source.**
-
-These are the principles I use when building my projects.
-
-This page explains how they shape this site and the way I approach software.
-
-[![License: GPL-3.0-or-later](https://img.shields.io/badge/License-GPL--3.0--or--later-blue.svg)](LICENSE)
-[![Open Source Love](https://img.shields.io/badge/Open%20Source-%E2%9D%A4%EF%B8%8F-red)](https://github.com/kda2210)
-[![Support voluntary](https://img.shields.io/badge/Support-%E2%9D%A4%EF%B8%8F%20voluntary-blueviolet)](#en-support)
-[![Live demo](https://img.shields.io/badge/live-kda2210.github.io-8a2be2)](https://kda2210.github.io)
-![No libraries](https://img.shields.io/badge/libraries-0-success)
-
----
-
-## 🌿 Why these principles matter
-
-I want the software I build to remain accessible to everyone. I follow the same principles across my projects, whatever each application is designed to do.
-
-|  | Principle | In short |
-|:---:|---|---|
-| 💸 | **Free** | You never pay to use it. |
-| 🚫 | **No ads** | Nothing competes for your attention. |
-| 🔁 | **No subscriptions** | Install once, use it for as long as you like. |
-| 📴 | **Works offline** | Core features work without an internet connection. |
-| 🔓 | **Open Source** | Nothing hidden. Read it, verify it, build on it. |
-
-<details>
-<summary><b>Read the full reasoning behind each principle</b></summary>
-
-### ✔️ Free
-
-You never have to pay to use my apps. Useful tools should be available regardless of someone's financial situation.
-
-### ✔️ No ads
-
-Ads interrupt the task at hand and make an application less pleasant to use. I prefer software that helps with a task without competing for the user's attention.
-
-### ✔️ No subscriptions
-
-For small personal tools, a subscription often feels unnecessary. I want people to be able to install an app and keep using it without taking on another monthly payment.
-
-### ✔️ Works offline
-
-I design my applications so their core features work without an internet connection. That removes the need for a server, improves privacy, and makes the apps usable in more places. *This page is a small exception: the avatar image is loaded from GitHub. Without a connection it still works, with a placeholder icon instead.*
-
-### ✔️ Open Source from day one
-
-I publish each project as open source from the start. You can inspect the code, see how the application works, check for hidden behaviour, suggest improvements, send fixes (see [Contributing](#en-contributing)), or use the code as a starting point for your own work. The code also remains available if I stop maintaining the project.
-
-</details>
-
-<p align="right">(<a href="#en-top">⬆ back to top</a>)</p>
-
----
-
-<a name="en-about"></a>
-## 📖 About
-
-kda2210.github.io is my personal digital business card. It contains an avatar, a short description, and links for getting in touch. The page is a single static HTML file with no build step, frameworks, or libraries. It also has a few details that take more work than the file size suggests: a soft light that follows the cursor or finger and moves slowly when left alone, a card that reacts to the phone's orientation, and a few smaller touches.
-
-I made the page for my own use. I published it so others can see how it works and use the code as a reference if they find it helpful.
-
----
-
-<a name="en-screenshots"></a>
-## 🎬 Screenshots
-
-<details>
-<summary><b>📸 Show screenshot</b></summary>
-<br>
-
-<p align="center">
-  <a href="docs/Screenshot_en.jpg" target="_blank">
-    <img src="docs/Screenshot_en.jpg" width="220" alt="Card preview">
-  </a>
-</p>
-
-<p align="center"><sub>Click the screenshot to open it full size</sub></p>
-
-</details>
-
----
-
-<a name="en-try"></a>
-## 🔗 Try it
-
-Live: **[kda2210.github.io](https://kda2210.github.io)**
-
-To run it locally, clone or download the repository and open `index.html` in a browser. There's nothing to install or build.
-
----
-
-<a name="en-features"></a>
-## ✨ Features
-
-### 🌍 RU / EN
-
-The page remembers your language choice between visits.
-
----
-
-### 💡 Ambient light
-
-A soft light follows the cursor or your finger. When you stop moving, it slowly drifts on its own.
-
----
-
-### 📱 Gyroscope on mobile
-
-When you tilt your phone, the background, light, and card respond with a subtle parallax effect.
-
----
-
-### 📇 Save contact
-
-Creates a vCard in the browser without sending anything to a server.
-
----
-
-### 🕐 Live clock
-
-Displays the owner's current local time.
-
----
-
-### ♿ Respects `prefers-reduced-motion`
-
-If your system is set to reduce motion, the animations switch off.
-
----
-
-### 👀 A hidden easter egg
-
-Not telling. Find it yourself.
-
----
-
-### 🪶 No libraries or frameworks
-
-The page uses HTML, CSS, and JavaScript in one file, with no libraries to install or update.
-
-<p align="right">(<a href="#en-top">⬆ back to top</a>)</p>
-
----
-
-<a name="en-built-with"></a>
-## 🛠️ Built with
-
-The page is built with HTML, CSS, and JavaScript, without frameworks or build tools. It uses a few browser APIs directly: the Web Audio API for sound and the Device Orientation API for the gyroscope. The animations use CSS custom properties and `@keyframes`. The page loads no external fonts: it uses the fonts already installed on your device.
-
-```
-index.html             — the card itself (this page)
-supporters/index.html  — the shared Hall of Supporters page
-background.webp        — background image (generated by tools/make_background.py)
-tools/                 — the script that generates the background image
-docs/                  — screenshots used in this README
-LICENSE                — GNU GPL v3 or later (source code)
-TRADEMARKS.md          — project name, logo and icon policy
-SECURITY.md            — how to report a security issue
-CONTRIBUTING.md        — how to contribute and the contribution terms
-CODE_OF_CONDUCT.md     — code of conduct
-THIRD_PARTY.md         — origin of the icons and trademark notices
-.github/FUNDING.yml    — support links shown by GitHub
-.github/PULL_REQUEST_TEMPLATE.md — checklist and consent for pull requests
-.github/ISSUE_TEMPLATE/ — templates for reporting problems and ideas
-```
-
----
-
-<a name="en-fork"></a>
-## 🍴 Want to build your own?
-
-The code is open, so you can create your own version. The main things to change are:
-
-- the Telegram / email / VK / phone links
-- the avatar (its URL is also used in `<head>`, for the icons and `og:image`) and the background image
-- the project name wherever it appears, and the logo and icon (see the [Trademark Policy](TRADEMARKS.md))
-- the timezone in the `TIMEZONE` variable, and the city name in the clock tooltip
-- the details in the vCard generator
-- the meta tags in `<head>` (title, description, Open Graph, canonical) and the JSON-LD block
-- the tagline and the text underneath it
-
----
-
-<a name="en-security"></a>
-## 🔐 Security
-
-If you've found a genuine security issue, please follow the instructions in [SECURITY.md](https://github.com/kda2210/kda2210.github.io/blob/main/SECURITY.md) instead of reporting it in a public issue.
-
----
-
-<a name="en-faq"></a>
-## ❓ FAQ
-
-<details>
-<summary><b>Why not React / a static site generator / some build tool?</b></summary>
-<br>
-
-A small personal page doesn't need a build pipeline. Keeping it in one file makes the code easier to read, inspect, and reuse.
-
-</details>
-
-<details>
-<summary><b>Can I use your photo or contact details if I fork this?</b></summary>
-<br>
-
-No — see the note in [License](#en-license). Swap them for your own, that's the whole point of forking it.
-
-</details>
-
-<details>
-<summary><b>Does it track or analyze visitors?</b></summary>
-<br>
-
-There are no analytics, cookies, or other visitor-tracking tools, and the page doesn't record who opens it. The only thing saved in your browser is your language choice. The only external request is the avatar, which comes from GitHub.
-
-</details>
-
-<details>
-<summary><b>What's the easter egg?</b></summary>
-<br>
-
-👀
-
-</details>
-
-<p align="right">(<a href="#en-top">⬆ back to top</a>)</p>
-
----
-
-<a name="en-license"></a>
-## 📄 License
-
-Copyright (C) 2026 kda2210 and contributors
-
-This project is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version. See [LICENSE](LICENSE).
-
-The project name **kda2210.github.io**, its logo and icon are not covered by the GPL. Their use is governed by the [Trademark Policy](TRADEMARKS.md).
-
-The personal content in this repository — including the photo, phone number, email address, social links and the screenshots in [docs/](docs/) that show them — is not part of the licensed source code and is not provided for reuse. If you fork this project, replace these materials with your own. See [Want to build your own?](#en-fork).
-
-The background image is generated by the script in [tools/](tools/), and the icons are original drawings made for this project; both are licensed like the code. Their origin and trademark notices are in [THIRD_PARTY.md](THIRD_PARTY.md).
-
----
-
-## ❤️ Why I keep building
-
-Building and maintaining applications takes time. I do it because I enjoy making tools that can be useful in everyday life.
-
-If even one of my applications has been useful to you, then all the hours spent building it were worth it. Thank you for using my projects.
-
----
-
-<a name="en-support"></a>
-## ❤️ Voluntary Support
-
-Voluntary contributions help me spend more time improving existing projects and working on new ones. Choose whichever method is most convenient. The amount is up to you, and no amount is too small. Contributions do not unlock features or change how the apps work.
-
-<details>
-<summary><b>💳 Show all ways to support</b></summary>
-
-<br>
-
-**One-time — card (Russia)**
-
-<p align="left">
-<a href="https://pay.cloudtips.ru/p/89752366"><img src="https://img.shields.io/badge/CloudTips-One--time%20card-0a84ff" alt="CloudTips"></a>
-<a href="https://yoomoney.ru/to/4100119409642062"><img src="https://img.shields.io/badge/YooMoney-One--time%20transfer-8b3ffd" alt="YooMoney"></a>
-</p>
-
-**Ongoing — monthly support**
-
-<p align="left">
-<a href="https://boosty.to/kda2210"><img src="https://img.shields.io/badge/Boosty-Monthly%20support-f15f2c" alt="Boosty"></a>
-</p>
-
-*This is monthly support, not a subscription, and can be stopped at any time.*
-
-**Crypto**
-
-₮ USDT (TRC20)
-```text
-TJXTxpVagstdhLoZqigZsvyP2CLRzwdgiF
-```
-
-₿ Bitcoin
-```text
-bc1q4p4zesf49zsufnwj3c3ux77fcxzslha4djukwp
-```
-
-◈ ETH (ERC20) / USDC (Base) / BNB (BEP20)
-```text
-0x997250d092b4c2DF645BaA9CA512891f7C3DD351
-```
-
-☀️ SOL (Solana)
-```text
-KidCphzsH8FwNqirSKidVJUEE8ehN8g2WQtNBmuMhPi
-```
-
-💎 TON
-```text
-UQBHfMPQ2zQWno06shSoYWTxZHVl6zGPctfqBnsRQf4r0U4X
-```
-
-✕ XRP (Ripple)
-```text
-r3e3iyezjaGAsB64aNEfGDgrPYmachHZyc
-```
-
-★ XLM (Stellar)
-```text
-GBVZ3TMMJLWJ7RUCM2X6QQZADWHFLHEGDDVOT3TPLVLJFQOCEGVLUCU4
-```
-
-**Prefer another method ?**
-
-✉️ kda2210@duck.com
-
-</details>
-
-**[Hall of Supporters](https://kda2210.github.io/supporters)** is a shared thank-you page for my projects. Names are added only with explicit permission. Supporting a project never adds your name automatically.
-
-<p align="right">(<a href="#en-top">⬆ back to top</a>)</p>
-
----
-
-<a name="en-partners"></a>
-## 🏛️ For Organizations & Partners
-
-Everything above is for individuals, and none of it changes here: this project stays 100% free, ad-free, and fully functional for anyone who downloads it. This section doesn't add a paid tier — it just describes a different kind of supporter.
-
-Organizations — companies, foundations, employers, NGOs, schools, research institutions and public bodies — sometimes want to support this work in ways an individual can't, or need to put a project in front of a group of people at once. A few ways that works:
-
-- **Sponsorship credit.** A contribution gets a static "Supported by [name]" line here and on the [Hall of Supporters](https://kda2210.github.io/supporters) — not a banner, not a pop-up, nothing shown inside the app itself.
-- **Support agreement.** The project is already free for organizations under the GPL. If you need a written agreement, it can be arranged officially, with a contract and an invoice. It can cover **priority responses** to your questions, **fixes on agreed terms** (priority and timeline), **help with deployment** (installation, configuration, rollout to your people) and **custom changes** made for you. Scope, response times and price are agreed in writing before any work starts, and whether the result is published in the open project is agreed in advance. Each person in your organization still gets the same free, full version, exactly like everyone else.
-
-<details>
-<summary><b>Does "free" still apply if my organization is paying?</b></summary>
-<br>
-
-Yes. An agreement with an organization pays for support, deployment help and custom work — it never turns a feature on or off for anyone. Every individual gets the exact same free, full version whether they found it themselves or got it through an organization.
-
-</details>
-
-### 🎯 Fund a specific feature
-
-Sponsor a concrete addition — a new language, a specific capability — and get named, permanent credit for it once it ships. It's released free to everyone regardless, same as everything else.
-
-1. You propose a feature — or, if this project keeps a public roadmap, pick one from there.
-2. We agree on scope, timeline, and price.
-3. You fund it — in full, or split with other sponsors.
-4. It ships free for everyone.
-5. You get a "Funded by [name]" credit in the changelog and here.
-
-Rough pricing depends on scope — a translation might run a couple hundred dollars, a small feature more, something larger more still. Always discussed and agreed before any work starts, never a fixed price list.
-
-**Currently seeking sponsors**
-
-| Feature | Status |
-|---|---|
-| _— open slot —_ | _seeking a sponsor_ |
-
-*(This table only lists something once there's a real feature to fund — an honest empty slot beats a made-up percentage.)*
-
-This particular page doesn't have an obvious organizational use case on its own — it's my personal card, not a tool. But it's also the canonical home of these principles, so if you'd rather sponsor the whole lineup of projects instead of one specific tool, this is the right place to reach out.
-
-Interested? **kda2210@duck.com** — put "Partnership" in the subject line.
-
-<p align="right">(<a href="#en-top">⬆ back to top</a>)</p>
-
----
-
-<!-- ROADMAP TOGGLE (section): delete this comment pair for a project that has a real roadmap to show
-
-<a name="en-roadmap"></a>
-## 🗺️ Public Roadmap
-
-*(Per-project: list 2–4 real upcoming features here once there's something concrete, so sponsors have real things to fund. Delete this whole section for a project that doesn't have a roadmap worth showing yet — an empty roadmap looks worse than no roadmap.)*
-
-**Not planned, on principle:**
-- Server-side features that would require giving up offline use
-- Analytics or tracking of any kind
-- Paid tiers or premium features
-
-Want to suggest something? [Open an issue](https://github.com/kda2210/kda2210.github.io/issues).
-
-<p align="right">(<a href="#en-top">⬆ back to top</a>)</p>
-
----
-
--->
-
-<a name="en-contributing"></a>
-## 🤝 Contributing
-
-Fixes and improvements are welcome.
-
-- Read [CONTRIBUTING.md](CONTRIBUTING.md): how to report a problem, how to run and check the page, and what makes a good pull request.
-- Please follow the [Code of Conduct](CODE_OF_CONDUCT.md).
-- Keep the project's principles: no external requests, no tracking, no frameworks or libraries.
-- By sending a pull request you agree to the [contribution terms](CONTRIBUTING.md#en-terms). In short: you keep your copyright, the project stays GPL-3.0-or-later for everyone, and I may use your contribution in this and my other projects on any terms, with no obligations to you beyond credit in the git history.
-
-### Contributors
-
-Thank you to everyone who helps develop the project ❤️
-
-[![Contributors](https://contrib.rocks/image?repo=kda2210/kda2210.github.io)](https://github.com/kda2210/kda2210.github.io/graphs/contributors)
-
-<p align="right">(<a href="#en-top">⬆ back to top</a>)</p>
-
----
-
-## 🌱 Thank you
-
-Thank you for reading this far.
-
-Whether or not you decide to support these projects, I'm sincerely grateful to everyone who uses them. You're the reason they continue to grow. ❤️
-
-<p align="right"><a href="#ru-top">🇷🇺 Читать на русском ↓</a></p>
-
----
-
 <a name="ru-top"></a>
-
 # 🇷🇺 Русский
 
 *Личная цифровая визитка в одном HTML-файле. В ней больше внимания к деталям, чем можно ожидать от такой небольшой страницы.*
@@ -573,7 +97,7 @@ Whether or not you decide to support these projects, I'm sincerely grateful to e
 
 ### ✔️ Работа без интернета
 
-Основные возможности моих приложений работают без подключения к серверу. Это упрощает работу программы, помогает сохранить конфиденциальность и позволяет пользоваться ею в разных местах. *У этой страницы есть небольшое исключение: аватар загружается с GitHub. Без подключения страница всё равно работает, но вместо него показывается значок-заглушка.*
+Основные возможности моих приложений работают без подключения к серверу. Это упрощает работу программы, помогает сохранить конфиденциальность и позволяет пользоваться ею в разных местах. *У этой страницы есть небольшое исключение: аватар загружается с GitHub. Сохранённая на компьютер копия открывается и без интернета, но вместо фотографии в ней значок-заглушка.*
 
 ### ✔️ Открытый исходный код с самого начала
 
@@ -735,7 +259,7 @@ THIRD_PARTY.md         — происхождение иконок и уведо
 </details>
 
 <details>
-<summary><b>Можно ли использовать твою фотографию или контакты в своей копии проекта?</b></summary>
+<summary><b>Можно ли использовать вашу фотографию или контакты в своей копии проекта?</b></summary>
 <br>
 
 Нет. Подробнее об этом написано в разделе [«Лицензия»](#ru-license). Замените фотографию и контактные данные своими — для этого и предназначена копия проекта.
@@ -746,7 +270,7 @@ THIRD_PARTY.md         — происхождение иконок и уведо
 <summary><b>Страница собирает сведения о посетителях?</b></summary>
 <br>
 
-Нет. Здесь нет аналитики, файлов cookie и других средств отслеживания, страница не записывает, кто её открывает. В браузере сохраняется только выбранный язык. Единственный внешний запрос — аватар, он загружается с GitHub.
+Нет. Здесь нет аналитики, файлов cookie и других средств отслеживания, страница не записывает, кто её открывает. В браузере сохраняется только выбранный язык. Единственный внешний запрос — аватар, он загружается с GitHub. Хостинг GitHub Pages в целях безопасности записывает IP-адреса посетителей; у меня к этим данным доступа нет.
 
 </details>
 
@@ -847,7 +371,7 @@ r3e3iyezjaGAsB64aNEfGDgrPYmachHZyc
 GBVZ3TMMJLWJ7RUCM2X6QQZADWHFLHEGDDVOT3TPLVLJFQOCEGVLUCU4
 ```
 
-**Другой способ ?**
+**Другой способ?**
 
 ✉️ kda2210@duck.com
 
@@ -951,4 +475,479 @@ GBVZ3TMMJLWJ7RUCM2X6QQZADWHFLHEGDDVOT3TPLVLJFQOCEGVLUCU4
 
 Я благодарен каждому, кто пользуется моими проектами, независимо от того, решит ли он поддержать их. Именно интерес пользователей помогает мне продолжать эту работу. ❤️
 
-<p align="right"><a href="#en-top">🇬🇧 Читать на английском ↑</a></p>
+<p align="right"><a href="#en-top">🇬🇧 Read in English ↓</a></p>
+
+---
+
+<a name="en-top"></a>
+# 🇬🇧 English
+
+*A personal digital business card in one HTML file, with more attention to detail than you might expect.*
+
+<p align="center">
+<a href="#en-about">📖 About</a> ·
+<a href="#en-try">🔗 Try it</a> ·
+<a href="#en-features">✨ Features</a> ·
+<a href="#en-license">📄 License</a> ·
+<a href="#en-support"><img src="https://img.shields.io/badge/%E2%9D%A4%EF%B8%8F-Support%20this%20project-e25555" alt="Support this project"></a> ·
+<a href="#en-partners">🏛️ Partners</a> ·
+<!-- ROADMAP TOGGLE (nav): delete this comment pair to show the link for a project that has a roadmap
+<a href="#en-roadmap">🗺️ Roadmap</a> ·
+-->
+<a href="#en-contributing">🤝 Contributing</a> ·
+<a href="https://github.com/kda2210/kda2210.github.io/issues">🐛 Issues</a> ·
+<a href="#ru-top">🇷🇺 RU</a>
+</p>
+
+<details>
+<summary>📑 Table of contents</summary>
+
+- [About](#en-about)
+- [Screenshots](#en-screenshots)
+- [Try it](#en-try)
+- [Features](#en-features)
+- [Built with](#en-built-with)
+- [Want to build your own?](#en-fork)
+- [Security](#en-security)
+- [FAQ](#en-faq)
+- [License](#en-license)
+- [Support](#en-support)
+- [For Organizations & Partners](#en-partners)
+- [Contributing](#en-contributing)
+<!-- ROADMAP TOGGLE (toc): delete this comment pair to show the entry for a project that has a roadmap
+- [Public Roadmap](#en-roadmap)
+-->
+- 🐛 [Report an issue](https://github.com/kda2210/kda2210.github.io/issues) ↗
+
+</details>
+
+**A personal page doesn't need a framework, a build process, or a long list of dependencies.**
+
+I wanted to see how much I could build in a single HTML file without making the project harder to use or maintain.
+
+> **How much can one HTML file do?**
+
+See for yourself: **[kda2210.github.io](https://kda2210.github.io)**
+
+---
+
+**Free. No ads. No subscriptions. Works offline. Open Source.**
+
+These are the principles I use when building my projects.
+
+This page explains how they shape this site and the way I approach software.
+
+[![License: GPL-3.0-or-later](https://img.shields.io/badge/License-GPL--3.0--or--later-blue.svg)](LICENSE)
+[![Open Source Love](https://img.shields.io/badge/Open%20Source-%E2%9D%A4%EF%B8%8F-red)](https://github.com/kda2210)
+[![Support voluntary](https://img.shields.io/badge/Support-%E2%9D%A4%EF%B8%8F%20voluntary-blueviolet)](#en-support)
+[![Live demo](https://img.shields.io/badge/live-kda2210.github.io-8a2be2)](https://kda2210.github.io)
+![No libraries](https://img.shields.io/badge/libraries-0-success)
+
+---
+
+## 🌿 Why these principles matter
+
+I want the software I build to remain accessible to everyone. I follow the same principles across my projects, whatever each application is designed to do.
+
+|  | Principle | In short |
+|:---:|---|---|
+| 💸 | **Free** | You never pay to use it. |
+| 🚫 | **No ads** | Nothing competes for your attention. |
+| 🔁 | **No subscriptions** | Install once, use it for as long as you like. |
+| 📴 | **Works offline** | Core features work without an internet connection. |
+| 🔓 | **Open Source** | Nothing hidden. Read it, verify it, build on it. |
+
+<details>
+<summary><b>Read the full reasoning behind each principle</b></summary>
+
+### ✔️ Free
+
+You never have to pay to use my apps. Useful tools should be available regardless of someone's financial situation.
+
+### ✔️ No ads
+
+Ads interrupt the task at hand and make an application less pleasant to use. I prefer software that helps with a task without competing for the user's attention.
+
+### ✔️ No subscriptions
+
+For small personal tools, a subscription often feels unnecessary. I want people to be able to install an app and keep using it without taking on another monthly payment.
+
+### ✔️ Works offline
+
+I design my applications so their core features work without an internet connection. That removes the need for a server, improves privacy, and makes the apps usable in more places. *This page is a small exception: the avatar is loaded from GitHub. A copy saved to your computer still opens without a connection, with a placeholder icon instead of the photo.*
+
+### ✔️ Open Source from day one
+
+I publish each project as open source from the start. You can inspect the code, see how the application works, check for hidden behaviour, suggest improvements, send fixes (see [Contributing](#en-contributing)), or use the code as a starting point for your own work. The code also remains available if I stop maintaining the project.
+
+</details>
+
+<p align="right">(<a href="#en-top">⬆ back to top</a>)</p>
+
+---
+
+<a name="en-about"></a>
+## 📖 About
+
+kda2210.github.io is my personal digital business card. It contains an avatar, a short description, and links for getting in touch. The page is a single static HTML file with no build step, frameworks, or libraries. It also has a few details that take more work than the file size suggests: a soft light that follows the cursor or finger and moves slowly when left alone, a card that reacts to the phone's orientation, and a few smaller touches.
+
+I made the page for my own use. I published it so others can see how it works and use the code as a reference if they find it helpful.
+
+---
+
+<a name="en-screenshots"></a>
+## 🎬 Screenshots
+
+<details>
+<summary><b>📸 Show screenshot</b></summary>
+<br>
+
+<p align="center">
+  <a href="docs/Screenshot_en.jpg" target="_blank">
+    <img src="docs/Screenshot_en.jpg" width="220" alt="Card preview">
+  </a>
+</p>
+
+<p align="center"><sub>Click the screenshot to open it full size</sub></p>
+
+</details>
+
+---
+
+<a name="en-try"></a>
+## 🔗 Try it
+
+Live: **[kda2210.github.io](https://kda2210.github.io)**
+
+To run it locally, clone or download the repository and open `index.html` in a browser. There's nothing to install or build.
+
+---
+
+<a name="en-features"></a>
+## ✨ Features
+
+### 🌍 RU / EN
+
+The page remembers your language choice between visits.
+
+---
+
+### 💡 Ambient light
+
+A soft light follows the cursor or your finger. When you stop moving, it slowly drifts on its own.
+
+---
+
+### 📱 Gyroscope on mobile
+
+When you tilt your phone, the background, light, and card respond with a subtle parallax effect.
+
+---
+
+### 📇 Save contact
+
+Creates a vCard in the browser without sending anything to a server.
+
+---
+
+### 🕐 Live clock
+
+Displays the owner's current local time.
+
+---
+
+### ♿ Respects `prefers-reduced-motion`
+
+If your system is set to reduce motion, the animations switch off.
+
+---
+
+### 👀 A hidden easter egg
+
+Not telling. Find it yourself.
+
+---
+
+### 🪶 No libraries or frameworks
+
+The page uses HTML, CSS, and JavaScript in one file, with no libraries to install or update.
+
+<p align="right">(<a href="#en-top">⬆ back to top</a>)</p>
+
+---
+
+<a name="en-built-with"></a>
+## 🛠️ Built with
+
+The page is built with HTML, CSS, and JavaScript, without frameworks or build tools. It uses a few browser APIs directly: the Web Audio API for sound and the Device Orientation API for the gyroscope. The animations use CSS custom properties and `@keyframes`. The page loads no external fonts: it uses the fonts already installed on your device.
+
+```
+index.html             — the card itself (this page)
+supporters/index.html  — the shared Hall of Supporters page
+background.webp        — background image (generated by tools/make_background.py)
+tools/                 — the script that generates the background image
+docs/                  — screenshots used in this README
+LICENSE                — GNU GPL v3 or later (source code)
+TRADEMARKS.md          — project name, logo and icon policy
+SECURITY.md            — how to report a security issue
+CONTRIBUTING.md        — how to contribute and the contribution terms
+CODE_OF_CONDUCT.md     — code of conduct
+THIRD_PARTY.md         — origin of the icons and trademark notices
+.github/FUNDING.yml    — support links shown by GitHub
+.github/PULL_REQUEST_TEMPLATE.md — checklist and consent for pull requests
+.github/ISSUE_TEMPLATE/ — templates for reporting problems and ideas
+```
+
+---
+
+<a name="en-fork"></a>
+## 🍴 Want to build your own?
+
+The code is open, so you can create your own version. The main things to change are:
+
+- the Telegram / email / VK / phone links
+- the avatar (its URL is also used in `<head>`, for the icons and `og:image`) and the background image
+- the project name wherever it appears, and the logo and icon (see the [Trademark Policy](TRADEMARKS.md#en-top))
+- the timezone in the `TIMEZONE` variable, and the city name in the clock tooltip
+- the details in the vCard generator
+- the meta tags in `<head>` (title, description, Open Graph, canonical) and the JSON-LD block
+- the tagline and the text underneath it
+
+---
+
+<a name="en-security"></a>
+## 🔐 Security
+
+If you've found a genuine security issue, please follow the instructions in [SECURITY.md](https://github.com/kda2210/kda2210.github.io/blob/main/SECURITY.md#en-top) instead of reporting it in a public issue.
+
+---
+
+<a name="en-faq"></a>
+## ❓ FAQ
+
+<details>
+<summary><b>Why not React / a static site generator / some build tool?</b></summary>
+<br>
+
+A small personal page doesn't need a build pipeline. Keeping it in one file makes the code easier to read, inspect, and reuse.
+
+</details>
+
+<details>
+<summary><b>Can I use your photo or contact details if I fork this?</b></summary>
+<br>
+
+No — see the note in [License](#en-license). Swap them for your own, that's the whole point of forking it.
+
+</details>
+
+<details>
+<summary><b>Does it track or analyze visitors?</b></summary>
+<br>
+
+There are no analytics, cookies, or other visitor-tracking tools, and the page doesn't record who opens it. The only thing saved in your browser is your language choice. The only external request is the avatar, which comes from GitHub. The hosting, GitHub Pages, logs visitors' IP addresses for security purposes; I don't get access to that data.
+
+</details>
+
+<details>
+<summary><b>What's the easter egg?</b></summary>
+<br>
+
+👀
+
+</details>
+
+<p align="right">(<a href="#en-top">⬆ back to top</a>)</p>
+
+---
+
+<a name="en-license"></a>
+## 📄 License
+
+Copyright (C) 2026 kda2210 and contributors
+
+This project is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version. See [LICENSE](LICENSE).
+
+The project name **kda2210.github.io**, its logo and icon are not covered by the GPL. Their use is governed by the [Trademark Policy](TRADEMARKS.md#en-top).
+
+The personal content in this repository — including the photo, phone number, email address, social links and the screenshots in [docs/](docs/) that show them — is not part of the licensed source code and is not provided for reuse. If you fork this project, replace these materials with your own. See [Want to build your own?](#en-fork).
+
+The background image is generated by the script in [tools/](tools/), and the icons are original drawings made for this project; both are licensed like the code. Their origin and trademark notices are in [THIRD_PARTY.md](THIRD_PARTY.md#en-top).
+
+---
+
+## ❤️ Why I keep building
+
+Building and maintaining applications takes time. I do it because I enjoy making tools that can be useful in everyday life.
+
+If even one of my applications has been useful to you, then all the hours spent building it were worth it. Thank you for using my projects.
+
+---
+
+<a name="en-support"></a>
+## ❤️ Voluntary Support
+
+Voluntary contributions help me spend more time improving existing projects and working on new ones. Choose whichever method is most convenient. The amount is up to you, and no amount is too small. Contributions do not unlock features or change how the apps work.
+
+<details>
+<summary><b>💳 Show all ways to support</b></summary>
+
+<br>
+
+**One-time — card (Russia)**
+
+<p align="left">
+<a href="https://pay.cloudtips.ru/p/89752366"><img src="https://img.shields.io/badge/CloudTips-One--time%20card-0a84ff" alt="CloudTips"></a>
+<a href="https://yoomoney.ru/to/4100119409642062"><img src="https://img.shields.io/badge/YooMoney-One--time%20transfer-8b3ffd" alt="YooMoney"></a>
+</p>
+
+**Ongoing — monthly support**
+
+<p align="left">
+<a href="https://boosty.to/kda2210"><img src="https://img.shields.io/badge/Boosty-Monthly%20support-f15f2c" alt="Boosty"></a>
+</p>
+
+*This is monthly support, not a subscription, and can be stopped at any time.*
+
+**Crypto**
+
+₮ USDT (TRC20)
+```text
+TJXTxpVagstdhLoZqigZsvyP2CLRzwdgiF
+```
+
+₿ Bitcoin
+```text
+bc1q4p4zesf49zsufnwj3c3ux77fcxzslha4djukwp
+```
+
+◈ ETH (ERC20) / USDC (Base) / BNB (BEP20)
+```text
+0x997250d092b4c2DF645BaA9CA512891f7C3DD351
+```
+
+☀️ SOL (Solana)
+```text
+KidCphzsH8FwNqirSKidVJUEE8ehN8g2WQtNBmuMhPi
+```
+
+💎 TON
+```text
+UQBHfMPQ2zQWno06shSoYWTxZHVl6zGPctfqBnsRQf4r0U4X
+```
+
+✕ XRP (Ripple)
+```text
+r3e3iyezjaGAsB64aNEfGDgrPYmachHZyc
+```
+
+★ XLM (Stellar)
+```text
+GBVZ3TMMJLWJ7RUCM2X6QQZADWHFLHEGDDVOT3TPLVLJFQOCEGVLUCU4
+```
+
+**Prefer another method?**
+
+✉️ kda2210@duck.com
+
+</details>
+
+**[Hall of Supporters](https://kda2210.github.io/supporters)** is a shared thank-you page for my projects. Names are added only with explicit permission. Supporting a project never adds your name automatically.
+
+<p align="right">(<a href="#en-top">⬆ back to top</a>)</p>
+
+---
+
+<a name="en-partners"></a>
+## 🏛️ For Organizations & Partners
+
+Everything above is for individuals, and none of it changes here: this project stays 100% free, ad-free, and fully functional for anyone who downloads it. This section doesn't add a paid tier — it just describes a different kind of supporter.
+
+Organizations — companies, foundations, employers, NGOs, schools, research institutions and public bodies — sometimes want to support this work in ways an individual can't, or need to put a project in front of a group of people at once. A few ways that works:
+
+- **Sponsorship credit.** A contribution gets a static "Supported by [name]" line here and on the [Hall of Supporters](https://kda2210.github.io/supporters) — not a banner, not a pop-up, nothing shown inside the app itself.
+- **Support agreement.** The project is already free for organizations under the GPL. If you need a written agreement, it can be arranged officially, with a contract and an invoice. It can cover **priority responses** to your questions, **fixes on agreed terms** (priority and timeline), **help with deployment** (installation, configuration, rollout to your people) and **custom changes** made for you. Scope, response times and price are agreed in writing before any work starts, and whether the result is published in the open project is agreed in advance. Each person in your organization still gets the same free, full version, exactly like everyone else.
+
+<details>
+<summary><b>Does "free" still apply if my organization is paying?</b></summary>
+<br>
+
+Yes. An agreement with an organization pays for support, deployment help and custom work — it never turns a feature on or off for anyone. Every individual gets the exact same free, full version whether they found it themselves or got it through an organization.
+
+</details>
+
+### 🎯 Fund a specific feature
+
+Sponsor a concrete addition — a new language, a specific capability — and get named, permanent credit for it once it ships. It's released free to everyone regardless, same as everything else.
+
+1. You propose a feature — or, if this project keeps a public roadmap, pick one from there.
+2. We agree on scope, timeline, and price.
+3. You fund it — in full, or split with other sponsors.
+4. It ships free for everyone.
+5. You get a "Funded by [name]" credit in the changelog and here.
+
+Rough pricing depends on scope — a translation might run a couple hundred dollars, a small feature more, something larger more still. Always discussed and agreed before any work starts, never a fixed price list.
+
+**Currently seeking sponsors**
+
+| Feature | Status |
+|---|---|
+| _— open slot —_ | _seeking a sponsor_ |
+
+*(This table only lists something once there's a real feature to fund — an honest empty slot beats a made-up percentage.)*
+
+This particular page doesn't have an obvious organizational use case on its own — it's my personal card, not a tool. But it's also the canonical home of these principles, so if you'd rather sponsor the whole lineup of projects instead of one specific tool, this is the right place to reach out.
+
+Interested? **kda2210@duck.com** — put "Partnership" in the subject line.
+
+<p align="right">(<a href="#en-top">⬆ back to top</a>)</p>
+
+---
+
+<!-- ROADMAP TOGGLE (section): delete this comment pair for a project that has a real roadmap to show
+
+<a name="en-roadmap"></a>
+## 🗺️ Public Roadmap
+
+*(Per-project: list 2–4 real upcoming features here once there's something concrete, so sponsors have real things to fund. Delete this whole section for a project that doesn't have a roadmap worth showing yet — an empty roadmap looks worse than no roadmap.)*
+
+**Not planned, on principle:**
+- Server-side features that would require giving up offline use
+- Analytics or tracking of any kind
+- Paid tiers or premium features
+
+Want to suggest something? [Open an issue](https://github.com/kda2210/kda2210.github.io/issues).
+
+<p align="right">(<a href="#en-top">⬆ back to top</a>)</p>
+
+---
+
+-->
+
+<a name="en-contributing"></a>
+## 🤝 Contributing
+
+Fixes and improvements are welcome.
+
+- Read [CONTRIBUTING.md](CONTRIBUTING.md#en-top): how to report a problem, how to run and check the page, and what makes a good pull request.
+- Please follow the [Code of Conduct](CODE_OF_CONDUCT.md#en-top).
+- Keep the project's principles: no external requests, no tracking, no frameworks or libraries.
+- By sending a pull request you agree to the [contribution terms](CONTRIBUTING.md#en-terms). In short: you keep your copyright, the project stays GPL-3.0-or-later for everyone, and I may use your contribution in this and my other projects on any terms, with no obligations to you beyond credit in the git history.
+
+### Contributors
+
+Thank you to everyone who helps develop the project ❤️
+
+[![Contributors](https://contrib.rocks/image?repo=kda2210/kda2210.github.io)](https://github.com/kda2210/kda2210.github.io/graphs/contributors)
+
+<p align="right">(<a href="#en-top">⬆ back to top</a>)</p>
+
+---
+
+## 🌱 Thank you
+
+Thank you for reading this far.
+
+Whether or not you decide to support these projects, I'm sincerely grateful to everyone who uses them. You're the reason they continue to grow. ❤️
+
+<p align="right"><a href="#ru-top">🇷🇺 Читать на русском ↑</a></p>

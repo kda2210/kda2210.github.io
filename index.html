@@ -17,7 +17,7 @@
 <link rel="canonical" href="https://kda2210.github.io/">
 
 <!-- Шрифты не загружаются из сети: используются шрифты, уже установленные на устройстве -->
-<noscript><style>.hero, .actions{ opacity:1 !important; transform:none !important; }</style></noscript>
+<noscript><style>.hero, .actions{ opacity:1 !important; transform:none !important; } .lang-switch, .vcard-fab, .clock-corner{ display:none !important; }</style></noscript>
 
 <link rel="preconnect" href="https://avatars.githubusercontent.com">
 <link rel="icon" href="https://avatars.githubusercontent.com/u/193797799?s=300">
@@ -218,7 +218,8 @@ body{
   75%{ text-shadow:-3px 0 #ff3dcf, 3px 0 #3dff6b; transform:translate(-2px,0) skewX(3deg); }
   90%{ text-shadow:2px 0 #7a3dff, -2px 0 #f6ff3d; transform:translate(1px,0) skewX(-1deg); }
 }
-.hero-title.freakout-text{ animation: text-glitch .16s steps(1) infinite; }
+/* специфичность выше, чем у .loaded .hero-title, иначе анимация блика перебивает глитч */
+.hero .hero-title.freakout-text{ animation: text-glitch .16s steps(1) infinite; background:none; color:var(--mist); }
 
 .hero-title, .hero-sub, #divider-text, .btn-text{ transition: opacity .18s ease; }
 
@@ -294,7 +295,8 @@ body{
 }
 .vcard-fab svg{ width:22px; height:22px; fill:currentColor; flex-shrink:0; }
 @media (hover:hover){ .vcard-fab:hover{ filter:brightness(1.15); } }
-.vcard-fab:active{ transform:scale(.96); }
+/* свойство scale, а не transform: transform задаёт .vcard-fab.show, и он перебивал нажатие */
+.vcard-fab:active{ scale:.96; }
 .vcard-fab:focus-visible{ outline:2px solid var(--mist); outline-offset:3px; }
 @media (prefers-reduced-motion:no-preference){
   .vcard-fab{ transition: opacity .5s ease .3s, transform .5s ease .3s, filter .2s ease, box-shadow .25s ease; }
@@ -764,13 +766,16 @@ body{
         );
       };
       if (typeof DeviceOrientationEvent.requestPermission === 'function') {
-        const requestGyro = function() {
+        // iOS спрашивает разрешение системным окном. Не показываем его, когда человек жмёт кнопку
+        // или тапает по аватару (пасхалка), а только при касании свободного места.
+        const requestGyro = function(e) {
+          if (e.target.closest && e.target.closest('a, button, #avatar-wrap')) return;
           DeviceOrientationEvent.requestPermission().then(function(state) {
+            window.removeEventListener('touchend', requestGyro);
             if (state === 'granted') window.addEventListener('deviceorientation', handleOrientation);
-          }).catch(function() {});
-          window.removeEventListener('touchend', requestGyro);
+          }).catch(function() {});   // касание не засчитано как действие (например, прокрутка): спросим позже
         };
-        window.addEventListener('touchend', requestGyro, { once: true });
+        window.addEventListener('touchend', requestGyro);
       } else {
         window.addEventListener('deviceorientation', handleOrientation);
       }
